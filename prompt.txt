@@ -1,0 +1,1 @@
+Write one deadpan weather forecast, a single line of at most 160 characters, for a city that does not exist. It has to be absurd and still land like something a real forecaster would read off the map, with a concrete image, number or detail that makes the invented place feel real. The program writes that one line to entry.txt.
